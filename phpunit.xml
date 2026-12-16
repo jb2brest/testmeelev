@@ -20,6 +20,13 @@
         <testsuite name="defauts">
             <directory>tests/Defauts</directory>
         </testsuite>
+        <testsuite name="premiers-pas">
+            <directory>tests/PremiersPas</directory>
+        </testsuite>
+        <!-- Tests End-to-End : exigent un ChromeDriver actif (make test-e2e) -->
+        <testsuite name="e2e">
+            <directory>tests/E2E</directory>
+        </testsuite>
     </testsuites>
     <source>
         <include>
