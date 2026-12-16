@@ -7,6 +7,7 @@
         "php": "^8.3"
     },
     "require-dev": {
+        "php-webdriver/webdriver": "^1.15",
         "phpunit/phpunit": "^12.0"
     },
     "autoload": {
@@ -26,8 +27,10 @@
         "seed": "php bin/seed.php",
         "serve": "php -S 127.0.0.1:8000 -t public public/index.php",
         "test": "phpunit --testsuite saine",
+        "test:premiers-pas": "phpunit --testsuite premiers-pas",
         "test:defauts": "phpunit --testsuite defauts",
-        "test:tout": "phpunit"
+        "test:e2e": "phpunit --testsuite e2e --testdox",
+        "test:tout": "phpunit --testsuite saine,defauts,premiers-pas"
     },
     "config": {
         "sort-packages": true
